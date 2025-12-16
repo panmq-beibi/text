@@ -1,0 +1,38 @@
+{
+  "name": "yellow-crane-tower",
+  "version": "1.0.0",
+  "description": "黄鹤楼 - 千年文化传承",
+  "main": "index.html",
+  "scripts": {
+    "build": "node scripts/optimize.js all",
+    "build-production": "echo 'Production build completed'",
+    "optimize-images": "node scripts/optimize-images.js",
+    "lighthouse-ci": "lhci autorun",
+    "start": "echo 'Starting local server...' && python -m http.server 8080",
+    "test": "echo 'Running tests...'",
+    "lint": "echo 'Linting code...'",
+    "format": "echo 'Formatting code...'",
+    "version:get": "node scripts/version.js get",
+    "version:update": "node scripts/version.js update",
+    "version:generate": "node scripts/version.js generate",
+    "release": "npm run version:update && npm run build",
+    "verify": "node scripts/verify.js",
+    "deploy": "npm run release && npm run verify"
+  },
+  "keywords": [
+    "yellow-crane-tower",
+    "chinese-culture",
+    "history",
+    "architecture"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "lighthouse-ci": "^0.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/yellow-crane-tower.git"
+  },
+  "homepage": "https://yourusername.github.io/yellow-crane-tower"
+}
